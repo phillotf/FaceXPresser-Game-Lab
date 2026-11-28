@@ -1,4 +1,4 @@
-# Switch Games Lab
+# FaceXPresser Game Lab
 
 Three simple games (racing, shooting, platform) with **21 different one- and two-switch control methods**, for trying out which kind of access works best for a player who uses 1 or 2 switches.
 
@@ -108,3 +108,7 @@ The "Calibrate head" button (and head gauge) only appear while a head-steering g
 1. On github.com: **+ → New repository**, name it e.g. `switch-games-lab`, Public, Create.
 2. **Add file → Upload files**, drag in `index.html` and `README.md` from the zip, **Commit changes**.
 3. **Settings → Pages → Branch: main, folder / (root) → Save**. After about a minute it is live at `https://<your-username>.github.io/switch-games-lab/` (https, so the camera works on any computer).
+
+## Graphics pass
+
+Shaded, more 3D look in all three games: lit/shaded trees and hills, solid cones with stripes and shadows, spinning coins with an edge, bevelled crates, glossy hood and lit steering wheel (racing); shaded aliens with highlights, metallic ship with engine glow, banded planet with shadow side (shooting); two-tone mountains, haze, shaded runner (platform).
