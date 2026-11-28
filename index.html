@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Switch Games Lab</title>
+<title>FaceXPresser Game Lab</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -184,7 +184,7 @@ details.gset summary em{font-style:normal;color:var(--mute);font-weight:500}
 <symbol id="a-plat" viewBox="0 0 400 260"><defs><linearGradient id="sk3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d8fe0"/><stop offset="1" stop-color="#fff0cc"/></linearGradient></defs><rect width="400" height="260" fill="url(#sk3)"/><circle cx="330" cy="50" r="22" fill="#fffde7"/><circle cx="90" cy="195" r="95" fill="#6dc176"/><circle cx="300" cy="205" r="80" fill="#7ccf84"/><rect y="200" width="400" height="60" fill="#8d6e63"/><rect y="196" width="400" height="12" fill="#7cb342"/><rect x="230" y="156" width="44" height="44" fill="#a1744a" stroke="#6b4a2c" stroke-width="4"/><path d="M234 160 L270 196 M270 160 L234 196" stroke="#6b4a2c" stroke-width="4"/><rect x="92" y="96" width="46" height="84" rx="18" fill="#2a79d8"/><circle cx="108" cy="122" r="9" fill="#fff"/><circle cx="128" cy="122" r="9" fill="#fff"/><circle cx="111" cy="123" r="4" fill="#111"/><circle cx="131" cy="123" r="4" fill="#111"/><rect x="94" y="100" width="42" height="9" rx="4" fill="#ff7043"/><ellipse cx="108" cy="182" rx="12" ry="7" fill="#263238"/><ellipse cx="130" cy="182" rx="12" ry="7" fill="#263238"/></symbol>
 </defs></svg>
 <div id="menu">
-  <header class="sethead"><div><h1>Switch Games Lab</h1><div class="note">Setup &nbsp;·&nbsp; for tutors and carers. <kbd class="s1">Space</kbd> = Switch 1, <kbd class="s2">Enter</kbd> = Switch 2, <kbd>F</kbd> full screen, <kbd>Esc</kbd> back</div></div>
+  <header class="sethead"><div><h1>FaceXPresser Game Lab</h1><div class="note">Setup &nbsp;·&nbsp; for tutors and carers. <kbd class="s1">Space</kbd> = Switch 1, <kbd class="s2">Enter</kbd> = Switch 2, <kbd>F</kbd> full screen, <kbd>Esc</kbd> back</div></div>
     <button class="cbtn go big" id="goPlayer">▶ Start player mode</button></header>
   <nav id="tabs" role="tablist"><button data-tab="sw">👆 Switches</button><button data-tab="eyes">📷 Eyes / camera</button><button data-tab="session">🎯 Session</button><button data-tab="try">🧪 Try &amp; assess</button><button data-tab="log">📊 Log</button></nav>
 
@@ -271,7 +271,7 @@ details.gset summary em{font-style:normal;color:var(--mute);font-weight:500}
     <button class="btn" id="copyLog">Copy log</button><button class="btn" id="clearLog">Clear log</button> <span id="copyMsg" class="note"></span>
   </section>
 </div>
-<div id="player" hidden><div id="phead"><div id="ptitle">Switch Games</div><div id="pnote" class="note" style="margin-left:auto;margin-right:2vw;font-size:clamp(14px,1.5vw,22px)"><span id="pcam"></span> <span id="psnd"></span></div><button id="pgear" title="Setup (for tutors)" aria-label="Setup">⚙</button></div>
+<div id="player" hidden><div id="phead"><div id="ptitle">FaceXPresser Games</div><div id="pnote" class="note" style="margin-left:auto;margin-right:2vw;font-size:clamp(14px,1.5vw,22px)"><span id="pcam"></span> <span id="psnd"></span></div><button id="pgear" title="Setup (for tutors)" aria-label="Setup">⚙</button></div>
   <div id="pscreen"></div>
   <div id="pbar"><span class="key">SWITCH</span><span id="pmsg"></span><div class="timer" id="ptimerw"><b id="ptimer" style="width:0"></b></div></div></div>
 <button id="qhandle" aria-label="Quick controls (M)" title="Quick controls (M)"><i></i></button>
@@ -546,7 +546,7 @@ function showSetup(){Music.stop();state='menu';$('player').hidden=true;cv.hidden
 let pgm='race';
 function pShow(scr,g){if(scr!==pscr||(g&&g!==pgm)) ppage=0;pscr=scr;if(g) pgm=g;buildP();}
 function buildP(){
-  const root=$('pscreen'),acts=[],labs=[];let h='',title='Switch Games';
+  const root=$('pscreen'),acts=[],labs=[];let h='',title='FaceXPresser Games';
   const add=(html,label,act,cls)=>{const i=acts.length;acts.push(act);labs.push(label);return '<button class="pi '+(cls||'')+'" data-pi="'+i+'"><span class="pn">'+(i+1)+'</span>'+html+'</button>';};
   const run=(g,m)=>()=>{P.game=g;P.method[g]=m.id;saveP();P.last=null;startMode(m,{from:'player'});};
   if(pscr==='pick'){
