@@ -112,3 +112,8 @@ The "Calibrate head" button (and head gauge) only appear while a head-steering g
 ## Graphics pass
 
 Shaded, more 3D look in all three games: lit/shaded trees and hills, solid cones with stripes and shadows, spinning coins with an edge, bevelled crates, glossy hood and lit steering wheel (racing); shaded aliens with highlights, metallic ship with engine glow, banded planet with shadow side (shooting); two-tone mountains, haze, shaded runner (platform).
+
+## Explore & Shoot (first-person game)
+A Wolfenstein-style 3D game: you walk around a small maze of rooms and tag friendly robots with star blasts, collecting stars. Walking is automatic; walls never trap you (sliding collision, wall-avoid steering, stuck detector that turns toward open space).
+Modes: Walk & shoot (auto) – 1 switch; Hold to turn, auto-fire – 1 switch; Turn left/right, auto-fire – 2 switches; Turn + fire – 2 switches; Head steering – camera.
+Settings per game: walking/turning speed, robots at once, robot speed, hits to tag, auto-fire interval, aim help.
